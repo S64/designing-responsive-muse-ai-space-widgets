@@ -25,4 +25,4 @@ AndroidとiOSの資料は、情報の選び方と配置の参考にします。m
 
 ## muse.ai で確認した範囲
 
-[references/appendix.md](appendix.md) に参考値を収録しました。
+Android端末での検証結果と適用範囲は [references/appendix.md](appendix.md) にまとめました。対象のSpaceで確かめる手順は [references/verification.md](verification.md) にあります。

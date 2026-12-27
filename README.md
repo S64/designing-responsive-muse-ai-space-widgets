@@ -17,7 +17,9 @@ muse.ai の環境で、ホーム画面のウィジェットに置くSpaceを作�
 - `references/verification.md`
   - 表示先の見分け方、境界での確認、実機での切り分け
 - `references/official-docs.md`
-  - 設計の根拠となる資料と、実機で確認した範囲
+  - ウィジェットの設計とページの実装に使う公開資料
+- `references/appendix.md`
+  - 特定のAndroid端末での実測値と検証結果。環境によって異なるため、参考に留めてください
 
 ## 導入
 

@@ -32,4 +32,6 @@
 
 ## 根拠
 
-比0.7は1を√2で割った値の近似です。0.85、1.18、2.5、3.4にはAndroidでの表示に合わせて調整した値が含まれます。大きさに応じて配置を変える考え方と実測の範囲は [references/official-docs.md](official-docs.md) に、文字の大きさを行に合わせる例は [references/best-practices.md](best-practices.md) にあります。
+比0.7は1を√2で割った値の近似です。0.85、1.18、2.5、3.4にはAndroidでの表示に合わせて調整した値が含まれます。Android端末で実際に試した寸法は [references/appendix.md](appendix.md) にあります。
+
+大きさに応じて配置を変える考え方は [references/official-docs.md](official-docs.md) に、文字の大きさを行に合わせる例は [references/best-practices.md](best-practices.md) にあります。

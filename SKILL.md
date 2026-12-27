@@ -81,7 +81,7 @@ muse.ai の環境で、ホーム画面のウィジェットに置くSpaceを作�
 
 確かめたことと、確認できなかったことを利用者に伝えます。
 
-測定や実機での検証は任意です。行う場合は [references/verification.md](references/verification.md) に従います。根拠資料と確認済みの範囲は [references/official-docs.md](references/official-docs.md) にあります。
+測定や実機での検証は任意です。行う場合は [references/verification.md](references/verification.md) に従います。設計の根拠となる資料は [references/official-docs.md](references/official-docs.md) に、Android端末での実測例は [references/appendix.md](references/appendix.md) にあります。付録の値や動作は環境によって異なるため、参考に留めます。
 
 ## うまくいかないとき
 
