@@ -1,0 +1,5 @@
+name: "designing-responsive-muse-ai-space-widgets"
+title: "Designing Responsive muse.ai Space Widgets"
+description: "For muse.ai only. Designs and fixes Spaces for Android and iOS home screen widgets. Use when creating a widget from a Space, choosing what to show at each size, or fixing clipped text and images after resizing."
+category: "Work and knowledge"
+include_in_prompt: false
